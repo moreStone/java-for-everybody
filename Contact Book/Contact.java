@@ -86,8 +86,7 @@ class ContactBook {
         }
     }
 }
-
-public class ContactBookProgram {
+ class ContactBookProgram {
     public static void RunContactBook(String[] args) {
         ContactBook contactBook = new ContactBook();
         Scanner scanner = new Scanner(System.in);
